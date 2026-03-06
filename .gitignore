@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# MuJoCo & simulation outputs (large files)
+logs_mjx_d2v14_adapt_short/*.pkl
+logs_mjx_intent_coupling/*.csv
+logs_mjx_intent_coupling/figures/
+
+# Keep summary JSON and key docs, include figures
+!logs_mjx_intent_coupling/intent_coupling_v1_summary.json
+!logs_mjx_intent_coupling/figures/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
